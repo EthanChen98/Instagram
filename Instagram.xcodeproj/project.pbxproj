@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BB000002000000000000001 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001 /* Post.swift */; };
+		BB000004000000000000001 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000003000000000000001 /* User.swift */; };
+		BB000006000000000000001 /* PostTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000005000000000000001 /* PostTableViewCell.swift */; };
+		BB000008000000000000001 /* PhotoGridCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000007000000000000001 /* PhotoGridCollectionViewCell.swift */; };
+		BB000010000000000000001 /* ProfileHeaderCollectionReusableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000009000000000000001 /* ProfileHeaderCollectionReusableView.swift */; };
 		8CEA9EA0F8C251D29260E867 /* Pods_Instagram_InstagramUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C2481E13A091D5D7E15A78FF /* Pods_Instagram_InstagramUITests.framework */; };
 		AA49A3B32670778F0027FBF8 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA49A3B22670778F0027FBF8 /* DatabaseManager.swift */; };
 		AA49A3B5267078540027FBF8 /* AtuhManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA49A3B4267078540027FBF8 /* AtuhManager.swift */; };
@@ -97,6 +102,11 @@
 		AA4E7ABF266DF53300A26D2E /* NotificationsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotificationsViewController.swift; sourceTree = "<group>"; };
 		AA4E7AC4266F39E500A26D2E /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		AABF0FCC26844D8C00620964 /* RegistrationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewController.swift; sourceTree = "<group>"; };
+		BB000001000000000000001 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		BB000003000000000000001 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		BB000005000000000000001 /* PostTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostTableViewCell.swift; sourceTree = "<group>"; };
+		BB000007000000000000001 /* PhotoGridCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoGridCollectionViewCell.swift; sourceTree = "<group>"; };
+		BB000009000000000000001 /* ProfileHeaderCollectionReusableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileHeaderCollectionReusableView.swift; sourceTree = "<group>"; };
 		AAEC1A17267B0E020038075B /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		B5BAECF22950D69648D41CBF /* Pods-InstagramTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InstagramTests.debug.xcconfig"; path = "Target Support Files/Pods-InstagramTests/Pods-InstagramTests.debug.xcconfig"; sourceTree = "<group>"; };
 		C2481E13A091D5D7E15A78FF /* Pods_Instagram_InstagramUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Instagram_InstagramUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -180,11 +190,31 @@
 			isa = PBXGroup;
 			children = (
 				AABF0FC826843B3100620964 /* Views */,
+				BB000011000000000000001 /* Models */,
 				AA4E7AA6266DF44600A26D2E /* Resources */,
 				AA4E7AA3266DF41B00A26D2E /* Controllers */,
 				AA4E7A80266DF3C800A26D2E /* Info.plist */,
 			);
 			path = Instagram;
+			sourceTree = "<group>";
+		};
+		BB000011000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001000000000000001 /* Post.swift */,
+				BB000003000000000000001 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BB000012000000000000001 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				BB000005000000000000001 /* PostTableViewCell.swift */,
+				BB000007000000000000001 /* PhotoGridCollectionViewCell.swift */,
+				BB000009000000000000001 /* ProfileHeaderCollectionReusableView.swift */,
+			);
+			path = Cells;
 			sourceTree = "<group>";
 		};
 		AA4E7A88266DF3C800A26D2E /* InstagramTests */ = {
@@ -280,6 +310,7 @@
 			children = (
 				AA4E7A7B266DF3C800A26D2E /* Assets.xcassets */,
 				AA4E7AA2266DF3E000A26D2E /* Storyboards */,
+				BB000012000000000000001 /* Cells */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -525,6 +556,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA4E7AB9266DF51000A26D2E /* LoginViewController.swift in Sources */,
+				BB000002000000000000001 /* Post.swift in Sources */,
+				BB000004000000000000001 /* User.swift in Sources */,
+				BB000006000000000000001 /* PostTableViewCell.swift in Sources */,
+				BB000008000000000000001 /* PhotoGridCollectionViewCell.swift in Sources */,
+				BB000010000000000000001 /* ProfileHeaderCollectionReusableView.swift in Sources */,
 				AA4E7AB4266DF4DD00A26D2E /* PostViewController.swift in Sources */,
 				AA4E7AC1266DF53300A26D2E /* ExploreViewController.swift in Sources */,
 				AA4E7AB6266DF4DD00A26D2E /* SearchViewController.swift in Sources */,
